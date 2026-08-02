@@ -84,6 +84,7 @@ select = ["ALL"]
 
 ignore = [
     # Disable whole sets of rules
+    "CPY", # flake8-copyright
     "DTZ", # flake8-datetimez
     "EM",  # flake8-errmsg
     "FBT", # flake8-boolean-trap
